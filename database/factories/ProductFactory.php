@@ -31,7 +31,7 @@ class ProductFactory extends Factory
             'price' => fake()->randomFloat(2, 5, 500), // $5 - $500
             'stock' => fake()->numberBetween(0, 100),
             'category_id' => Category::inRandomOrder()->first()->id,
-            'image' => 'products/' .$filename,
+            // 'image' => 'products/' .$filename,
             // 'image' => "https://picsum.photos/640/640?random=" . fake()->numberBetween(1, 1000),
         ];
     }

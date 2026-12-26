@@ -23,6 +23,7 @@ class DatabaseSeeder extends Seeder
         //     'email' => 'test@example.com',
         // ]);
 
-        Product::factory(50)->create();
+        // run seed product :  php artisan db:seed
+        Product::factory(100)->create();
     }
 }

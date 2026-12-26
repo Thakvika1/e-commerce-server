@@ -34,6 +34,7 @@ abstract class BaseApiCrudController extends Controller
     {
         $validated = app($this->storeRequest)->validated();
 
+        // if has file image, store it in public disk and save the path to database
         if (app($this->storeRequest)->hasFile('image')) {
             $validated['image'] =  $validated['image']->store('products', 'public');
         }
@@ -53,7 +54,7 @@ abstract class BaseApiCrudController extends Controller
     }
 
     // detail data
-    public function show($id)
+    public function show($id = null)
     {
         try {
             return response()->json([
