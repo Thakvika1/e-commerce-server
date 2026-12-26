@@ -19,7 +19,7 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => ['https://tikie-commerce-jfvxyv3xt-tiki-a706.vercel.app/', 'https://tikie-commerce-j62ssyvz6-tiki-a706.vercel.app/', 'https://tikie-commerce-git-main-tiki-a706.vercel.app/'],
+    'allowed_origins' => ['https://tikie-commerce-jfvxyv3xt-tiki-a706.vercel.app', 'https://tikie-commerce-j62ssyvz6-tiki-a706.vercel.app', 'https://tikie-commerce-git-main-tiki-a706.vercel.app'],
 
     'allowed_origins_patterns' => [],
 
